@@ -1,0 +1,11 @@
+python-dotenv
+python-telegram-bot
+google-genai
+requests
+pydantic
+pillow
+pytesseract
+fastapi
+uvicorn
+python-multipart
+python-telegram-bot
